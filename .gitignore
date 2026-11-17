@@ -1,0 +1,10 @@
+/localgit
+*.test
+*.out
+__pycache__/
+
+# Local files
+.env
+.vscode
+go.work
+go.work.sum
